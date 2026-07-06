@@ -319,13 +319,31 @@ def generate_narration():
             print(f"    TTS error for Scene {scene_num}: {e}")
 
     print(f"\n  Generated {len(narration_files)} narration clips")
-    return narration_files
+
+    # ── Generate ambient audio layers ───────────────────────────────
+    # Use AudioPipeline's real ambient generators to create a pre-mixed
+    # ambient-only base track. This replaces the silent audio placeholder
+    # in compose_video() with real cyberpunk atmosphere.
+    ambient_base_path = ASSETS_DIR / "ambient_base.mp3"
+    try:
+        ambient_layers = pipeline.generate_ambient_layers(BEATS)
+        if ambient_layers:
+            pipeline.mix_audio_layers(ambient_layers, ambient_base_path)
+            print(f"  Ambient base track: {ambient_base_path}")
+        else:
+            ambient_base_path = None
+            print("  No ambient layers requested by scenes — skipping")
+    except Exception as exc:
+        print(f"  Ambient generation failed ({exc}); using silence fallback")
+        ambient_base_path = None
+
+    return narration_files, ambient_base_path
 
 
 # ══════════════════════════════════════════════════════════════════════════════
 #  STAGE 4: Compose Final Video
 # ══════════════════════════════════════════════════════════════════════════════
-def compose_video(images, stock_files, narration_files):
+def compose_video(images, stock_files, narration_files, ambient_base_path: Path | None = None):
     """Compose all assets into a 45-second vertical video using ffmpeg."""
     print("\n" + "=" * 60)
     print("  STAGE 4: Composing Final Video (ffmpeg)")
@@ -434,24 +452,30 @@ def compose_video(images, stock_files, narration_files):
     if narration_files:
         print("\n  -> Mixing narration audio...")
 
-        silent_audio = ASSETS_DIR / "silent.aac"
-        cmd = [
-            "ffmpeg", "-y",
-            "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-            "-t", str(DURATION),
-            "-c:a", "aac",
-            str(silent_audio),
-        ]
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
-        if r.returncode != 0:
-            print(f"  Silent audio gen failed: {r.stderr[-200:]}")
-            shutil.copy(concat_output, final_output)
-            print(f"\n  Final video: {final_output}")
-            return final_output
+        # Use the real ambient base track if available, otherwise fall back
+        # to a silent placeholder so the amix graph always has input [1].
+        if ambient_base_path and Path(ambient_base_path).exists():
+            base_audio = str(ambient_base_path)
+            print(f"    Ambient base: {base_audio}")
+        else:
+            base_audio = str(ASSETS_DIR / "silent.aac")
+            cmd = [
+                "ffmpeg", "-y",
+                "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+                "-t", str(DURATION),
+                "-c:a", "aac",
+                base_audio,
+            ]
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+            if r.returncode != 0:
+                print(f"  Silent audio gen failed: {r.stderr[-200:]}")
+                shutil.copy(concat_output, final_output)
+                print(f"\n  Final video: {final_output}")
+                return final_output
 
-        # Input ordering: [0]=video, [1]=silent, [2+]=narration
+        # Input ordering: [0]=video, [1]=base_audio, [2+]=narration
         # The filter graph operates only on audio inputs [1:]
-        audio_inputs = ["-i", str(silent_audio)]
+        audio_inputs = ["-i", base_audio]
         filter_parts = []
         mix_inputs = "[1:a]"
         input_idx = 2
@@ -593,8 +617,8 @@ def main():
 
     images = generate_keyframes()
     stock_files = source_stock()
-    narration_files = generate_narration()
-    video_path = compose_video(images, stock_files, narration_files)
+    narration_files, ambient_base_path = generate_narration()
+    video_path = compose_video(images, stock_files, narration_files, ambient_base_path)
     valid = validate_output(video_path)
 
     elapsed = time.time() - start_time

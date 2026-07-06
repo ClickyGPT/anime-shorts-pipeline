@@ -441,6 +441,27 @@ class AudioPipeline:
         return None
 
     # ── Layer generation (delegates to ambient_audio.py generators) ────────
+    def generate_ambient_layers(
+        self,
+        scenes: List[Dict[str, Any]],
+    ) -> Dict[str, Path]:
+        """Generate all available ambient layers (ambience, tech, music, fx).
+
+        Returns only layers that were successfully generated. Callers
+        that want an ambient-only mix (without narration) can pass the
+        result directly to ``mix_audio_layers()``.
+        """
+        self._load_ambient_generators()
+        duration = self._get_total_duration(scenes)
+
+        raw: Dict[str, Optional[Path]] = {
+            "ambience": self._generate_ambience_layer(scenes, duration),
+            "tech": self._generate_tech_layer(scenes, duration),
+            "music": self._generate_music_layer(scenes, duration),
+            "fx": self._generate_fx_layer(scenes, duration),
+        }
+        return {k: v for k, v in raw.items() if v is not None}
+
     def generate_audio_layers(
         self,
         scenes: List[Dict[str, Any]],
