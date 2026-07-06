@@ -27,6 +27,10 @@ venv/
 frames/
 frame_*.png
 
+# Generated scene keyframes in assets/ (from FAL / OpenMontage pipeline).
+# The panel*.png placeholders are intentional source assets — keep them.
+assets/scene_*.png
+
 # Throwaway working files (TTS chunks, concat lists, silent stubs)
 tmp_media/
 tts_*.mp3
@@ -59,10 +63,10 @@ episodes/*/narration.mp3
 *.sqlite
 *.sqlite3
 .cache/
-.cache
 
 # ── YouTube OAuth token cache ─────────────────────────────────────────
-~/.cache/anime-shorts-pipeline/
+# (lives at ~/.cache/anime-shorts-pipeline/ — outside the repo, can't
+# be gitignored here; the .cache/ pattern above covers in-repo caches)
 
 # ── OS metadata ────────────────────────────────────────────────────────
 .DS_Store
