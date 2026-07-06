@@ -1,0 +1,13 @@
+{
+  "output_path": "episodes/EP008/final.mp4",
+  "exists": true,
+  "size_bytes": 15112270,
+  "resolution": "1080x1920",
+  "frame_rate": 24,
+  "codec": "h264",
+  "audio_codec": "aac",
+  "duration_seconds": 35.0,
+  "scenes": 4,
+  "crossfade_duration": 0.6,
+  "image_service": "AI Horde (scene 4) + Pollinations.ai (scenes 1-3)"
+}

@@ -1,0 +1,18 @@
+{
+  "base_style": "Classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, Ghost in the Shell lighting aesthetic; expressive line art, painterly cel shading, cinematic neon lighting, rain-soaked environments, high contrast, volumetric fog, film grain, vertical 9:16.",
+  "scene_prompts": [
+    {
+      "scene": 1,
+      "enhanced_prompt": "Protagonist in safehouse, mid-action grabbing go-bag, explosion visible through window behind him in orange bloom, his face half-lit by firelight half in shadow, debris beginning to fly toward window, rain outside contrasting with fire inside, dynamic pose mid-movement, coat trailing behind him, anime action composition with motion blur on background elements, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "enhanced_prompt": "Vertical composition of fire escape in rain, protagonist descending rapidly, above him the safehouse window glows orange, below him the street is dark and wet, his figure is framed by the metal grid of the fire escape creating a cage-like composition, rain streaks diagonal across the frame, he's looking up at the window with an expression of betrayal, not fear — betrayal, anime dramatic angle, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "enhanced_prompt": "Close-up of protagonist's hand holding a small radio, thumb on volume knob, the radio is backlit with a small green LED, his ear pressed to it, face not visible but body language suggests the ground has disappeared, rain falling on the radio and his hand, the darkness around him is absolute except for this tiny green light, intimate devastating moment, anime minimalist composition, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    }
+  ],
+  "negative_prompt": "photorealistic, 3d render, cgi, blurry, low quality, watermark, text overlay, deformed, ugly, extra limbs, bad anatomy, nsfw, cartoon, chibi, full body wide shot"
+}

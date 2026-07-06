@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-7",
+    "duration_seconds": 7.0,
+    "camera": "tracking shot, low angle, push in",
+    "emotion": "tension",
+    "transition": "fade in from black",
+    "key_frames": 28,
+    "action": "alley approach",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 2,
+    "seconds": "7-14",
+    "duration_seconds": 7.0,
+    "camera": "extreme close-up, frozen impact frame",
+    "emotion": "anticipation",
+    "transition": "hard cut",
+    "key_frames": 28,
+    "action": "the handshake",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 3,
+    "seconds": "14-21",
+    "duration_seconds": 7.0,
+    "camera": "low angle looking up, Dutch angle",
+    "emotion": "danger",
+    "transition": "speed line wipe",
+    "key_frames": 28,
+    "action": "gun from shadow",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 4,
+    "seconds": "21-28",
+    "duration_seconds": 7.0,
+    "camera": "extreme close-up of mouth and one eye",
+    "emotion": "shock",
+    "transition": "match cut",
+    "key_frames": 28,
+    "action": "contact's face",
+    "voiceover": "He knows my real name.",
+    "caption": ""
+  },
+  {
+    "scene": 5,
+    "seconds": "28-35",
+    "duration_seconds": 7.0,
+    "camera": "tracking shot reverse, dynamic lean",
+    "emotion": "flight",
+    "transition": "rgb split",
+    "key_frames": 28,
+    "action": "running",
+    "voiceover": "",
+    "caption": "Run."
+  }
+]

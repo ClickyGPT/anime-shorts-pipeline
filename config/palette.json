@@ -1,0 +1,43 @@
+{
+  "name": "Neon Noir Cyberpunk",
+  "description": "Primary color palette for GREY//GHOST series",
+  "colors": {
+    "primary": {
+      "cold_cyan": "#00FFFF",
+      "magenta": "#FF00FF", 
+      "amber_highlights": "#FFBF00",
+      "deep_blacks": "#0A0A0A",
+      "wet_asphalt": "#2C3E50",
+      "crt_green": "#00FF00",
+      "terminal_white": "#F0F0F0",
+      "emergency_red": "#FF0000"
+    },
+    "shadows": {
+      "shadow_base": "#050505",
+      "shadow_mid": "#0F0F0F",
+      "shadow_crush": "#000000"
+    },
+    "midtones": {
+      "cyan_tint": "#008888",
+      "magenta_tint": "#880088",
+      "ambient_glow": "#1A1A2E"
+    },
+    "highlights": {
+      "skin_amber": "#FFD700",
+      "neon_bloom": "#00FFFF",
+      "reflection": "#FFFFFF"
+    },
+    "grading": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  }
+}

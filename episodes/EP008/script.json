@@ -1,0 +1,115 @@
+{
+  "episode": "008",
+  "title": "Reset",
+  "duration": 35,
+  "theme": "agony",
+  "hook": "Can HEART be stopped?",
+  "act": 4,
+  "mystery": "Can HEART be stopped?",
+  "cinematic_moment": "Finger hovering over Enter key, screen reflected in eyes, tears.",
+  "emotional_reveal": "Deleting HEART erases the only copy of his sister's consciousness.",
+  "unanswered_question": "What does he choose?",
+  "character_arc_note": "Agony. Choose between sister and world. No good answer.",
+  "dominant_color": "#000033",
+  "color_shift": "Shifting — starts blue/cold, ends in ambiguous darkness",
+  "emotional_curve": [
+    "frozen grief",
+    "love and dread",
+    "decision",
+    "unresolved"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-8",
+      "camera": "medium shot, screen as underlight",
+      "emotion": "frozen grief",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "the terminal",
+      "sound": "terminal hum, low synth drone",
+      "transition": "fade in from black",
+      "caption": "HEART SYSTEM — CONFIRM SHUTDOWN? Y/N",
+      "image_prompt": "Protagonist sitting before a large terminal, screen showing HEART SYSTEM — CONFIRM SHUTDOWN? Y/N, his finger hovers over the Y key, the screen illuminates his face from below creating an eerie underlighting, the room is dark except for the screen and a single emergency light, his expression is the most complex of the entire season — grief, love, duty, rage all at once contained in stillness, anime climactic moment, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "time": "8-18",
+      "camera": "screen-within-scene, sister's face",
+      "emotion": "love and dread",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "sister's face — pixel portrait",
+      "sound": "low drone, breath, soft static",
+      "transition": "match cut",
+      "caption": "SUBJECT: A. MIRI",
+      "image_prompt": "Screen within the scene shows a simple digital portrait — the sister's face rendered in minimal anime style, pixel art adjacent to high-quality rendering, suggesting she exists as data, as code, as fragments, the portrait is looking out of the screen directly at protagonist directly at viewer, her expression is peaceful, knowing, perhaps even grateful, the screen glows warm amber in the cold blue room, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "time": "18-28",
+      "camera": "extreme close-up, single eye, terminal reflection",
+      "emotion": "decision",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "the choice — the eye",
+      "sound": "heartbeat, silence, single raindrop",
+      "transition": "no transition — hold",
+      "caption": "Y/N",
+      "image_prompt": "Extreme close-up of the protagonist's eye, the terminal reflection visible — we can see Y/N prompt reflected in his iris, a single tear forming at the corner of his eye but not falling, the eye is brown with flecks of amber, the reflection is blue and white, two worlds in one eye, the most intimate frame of the series, no context — just this eye, this choice, anime micro-expression style, vertical 9:16"
+    },
+    {
+      "scene": 4,
+      "time": "28-35",
+      "camera": "black screen, blinking cursor",
+      "emotion": "unresolved",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "final frame — NO RESOLUTION",
+      "sound": "rain beginning, terminal click, silence",
+      "transition": "fade to black",
+      "caption": "NEW USER DETECTED — WELCOME, MIRI.",
+      "image_prompt": "Black screen. Silence. Then — a cursor blinks. A login prompt appears: NEW USER DETECTED — WELCOME, MIRI. The cursor blinks after the name. Rain sound begins faintly. The screen is the only thing in the frame. No protagonist visible. No resolution. Cut to black. Vertical 9:16"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

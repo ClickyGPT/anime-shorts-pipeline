@@ -1,0 +1,18 @@
+{
+  "base_style": "Classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, Ghost in the Shell lighting aesthetic; expressive line art, painterly cel shading, cinematic neon lighting, rain-soaked environments, high contrast, volumetric fog, film grain, vertical 9:16.",
+  "scene_prompts": [
+    {
+      "scene": 1,
+      "enhanced_prompt": "Data center interior, rows of server racks stretching into darkness, main lights dying in a wave from back to front, emergency red lights activating with a harsh click visible as a frame of pure white, after the flash — red-lit aisles with deep black shadows, dust particles visible in red light, protagonist silhouette at far end of an aisle, completely still, the silence of the image is deafening, high contrast red/black, anime horror atmosphere, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "enhanced_prompt": "Protagonist's POV moving through red-lit server aisles, hand reaching into frame holding a small flashlight, beam cutting through dust and darkness, at the edge of the light — a figure moves between racks, just a shadow, just a suggestion, the flashlight beam trembles, emergency lights create strobe-like effect as some flicker, paranoia composition, anime thriller style, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "enhanced_prompt": "Close-up of an old terminal screen, green phosphor text on black, the screen is the only light source in the frame, text shows: SESSION LOG — USER: GHOST — DATE: 2021-11-03 followed by lines of code, then: UPLOAD COMPLETE — CONSCIOUSNESS MAPPED — HEART INITIALIZED, a hand enters frame touching the screen gently, rain on the server room window visible as moving shadows, emotional devastation in the simplicity of the frame, classic 1990s anime, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    }
+  ],
+  "negative_prompt": "photorealistic, 3d render, cgi, blurry, low quality, watermark, text overlay, deformed, ugly, extra limbs, bad anatomy, nsfw, cartoon, chibi, full body wide shot"
+}

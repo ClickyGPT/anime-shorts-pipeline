@@ -1,0 +1,26 @@
+[
+  {
+    "scene_number": 1,
+    "path": "episodes/EP003/assets/scene_01.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 2,
+    "path": "episodes/EP003/assets/scene_02.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 3,
+    "path": "episodes/EP003/assets/scene_03.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  }
+]

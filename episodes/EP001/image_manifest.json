@@ -1,0 +1,50 @@
+[
+  {
+    "scene_number": 1,
+    "path": "episodes/EP001/assets/scene_01.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 2,
+    "path": "episodes/EP001/assets/scene_02.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 3,
+    "path": "episodes/EP001/assets/scene_03.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 4,
+    "path": "episodes/EP001/assets/scene_04.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 5,
+    "path": "episodes/EP001/assets/scene_05.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  },
+  {
+    "scene_number": 6,
+    "path": "episodes/EP001/assets/scene_06.png",
+    "exists": false,
+    "size_bytes": 0,
+    "source": "bible",
+    "needs_generation": true
+  }
+]

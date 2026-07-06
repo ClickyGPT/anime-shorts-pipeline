@@ -1,0 +1,18 @@
+{
+  "base_style": "Classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, Ghost in the Shell lighting aesthetic; expressive line art, painterly cel shading, cinematic neon lighting, rain-soaked environments, high contrast, volumetric fog, film grain, vertical 9:16.",
+  "scene_prompts": [
+    {
+      "scene": 1,
+      "enhanced_prompt": "Extreme close-up of a cracked smartphone screen in darkness, the screen is the only light source, showing an encryption notification with a familiar key fingerprint, finger hovering over the screen trembling, the crack in the glass refracts the light into a subtle rainbow at the edge, background is pure black, the intimacy of the moment, warm amber screen light on dark skin, anime emotional close-up style, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "enhanced_prompt": "Over-shoulder shot watching decryption progress bar on laptop, the bar fills slowly, background shows protagonist's apartment at night with rain on window, his posture is rigid with tension, the decrypted message begins appearing character by character, each character appears with a subtle flash, the message partial visible: IF YOU'RE READING THIS I'M STILL—, the rest still decrypting, anime suspense composition, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "enhanced_prompt": "Close-up of protagonist's face, tears visible but not falling, eyes fixed on something off-screen, expression is complex — hope and pain and disbelief mixed, one hand pressed to mouth, the light source is warm gold from the phone screen reflected in his wet eyes, for the first time his guard is completely down, vulnerable, human, the tough spy exterior cracked open, painterly anime emotional moment, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    }
+  ],
+  "negative_prompt": "photorealistic, 3d render, cgi, blurry, low quality, watermark, text overlay, deformed, ugly, extra limbs, bad anatomy, nsfw, cartoon, chibi, full body wide shot"
+}

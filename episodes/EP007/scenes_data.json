@@ -1,0 +1,138 @@
+[
+  {
+    "scene_number": 1,
+    "time_range": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "overhead shot, table top, fluorescent",
+    "emotion": "clinical dread",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "the documents",
+    "sound": "paper shuffle, fluorescent hum",
+    "transition": {
+      "type": "fade_in_from_white",
+      "duration": 0.6
+    },
+    "caption": "PROJECT HEART — CLASSIFIED",
+    "image_prompt": "Overhead shot looking down at a table covered in printed documents and photographs, protagonist's hands spreading the papers, some pages show code architecture diagrams labeled PROJECT HEART, others show neural mapping visuals, a photograph of a young woman (sister) with SUBJECT: A.MIRI written on it, harsh overhead fluorescent lighting creating no shadows — clinical, exposed, documentary style within anime aesthetic, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": null,
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.3,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.3,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 2,
+    "time_range": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "close-up face, white screen light",
+    "emotion": "dawning horror",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "code recognition",
+    "sound": "low drone, breath, silence",
+    "transition": {
+      "type": "frame_tearing",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Close-up of protagonist's face lit by white screen light, eyes scanning left to right as reading code, expression shifting from confusion to dawning horror, the code reflected in his eyes, one hand rising slowly to touch his own head as if checking if he's real, the horror is quiet — no screaming — just the slow realization, high contrast white and black, anime psychological moment, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": "synth_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.45,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "shadow_crush": 0.9
+    }
+  },
+  {
+    "scene_number": 3,
+    "time_range": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "split-screen, glitch line down the middle",
+    "emotion": "memory fracture",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "memory flash",
+    "sound": "vhs hum, glitch, synth drone",
+    "transition": {
+      "type": "vhs_tracking_to_black",
+      "duration": 0.6
+    },
+    "caption": "FILE: 2019 — SOURCE: UNKNOWN",
+    "image_prompt": "Split composition — top half shows a fragmented memory: a younger protagonist at a computer, lab environment, blurred figures in background, the image is degraded like an old VHS tape with tracking lines and color bleed; bottom half shows present protagonist with hand on forehead in pain, the two halves connected by a vertical glitch line, anime experimental flashback style, warm tones in memory vs cold tones in present, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "static",
+      "music": "synth_drone",
+      "fx": "static"
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "static"
+      ],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": [
+        "static"
+      ]
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.3,
+      "chromatic_aberration": 0.6,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  }
+]

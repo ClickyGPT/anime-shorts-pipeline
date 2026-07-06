@@ -1,0 +1,139 @@
+[
+  {
+    "scene_number": 1,
+    "time_range": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "wide establishing, power cut wave",
+    "emotion": "stillness before horror",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "power cut",
+    "sound": "power down hum, emergency click, silence",
+    "transition": {
+      "type": "hard_cut_from_black",
+      "duration": 0.6
+    },
+    "caption": "POWER LOST.",
+    "image_prompt": "Data center interior, rows of server racks stretching into darkness, main lights dying in a wave from back to front, emergency red lights activating with a harsh click visible as a frame of pure white, after the flash — red-lit aisles with deep black shadows, dust particles visible in red light, protagonist silhouette at far end of an aisle, completely still, the silence of the image is deafening, high contrast red/black, anime horror atmosphere, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": "low_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [
+        "low_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 2,
+    "time_range": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "POV with handheld shake, flashlight beam",
+    "emotion": "paranoia",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "movement in the dark",
+    "sound": "footsteps, breath, flashlight hum",
+    "transition": {
+      "type": "flicker_strobe",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Protagonist's POV moving through red-lit server aisles, hand reaching into frame holding a small flashlight, beam cutting through dust and darkness, at the edge of the light — a figure moves between racks, just a shadow, just a suggestion, the flashlight beam trembles, emergency lights create strobe-like effect as some flicker, paranoia composition, anime thriller style, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "static",
+      "music": "low_drone",
+      "fx": "heartbeat"
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "static"
+      ],
+      "music": [
+        "low_drone"
+      ],
+      "fx": [
+        "heartbeat"
+      ]
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.4,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.3
+    }
+  },
+  {
+    "scene_number": 3,
+    "time_range": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "close-up on terminal screen",
+    "emotion": "devastation",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "the terminal",
+    "sound": "low synth drone, terminal hum",
+    "transition": {
+      "type": "fade_to_black",
+      "duration": 0.6
+    },
+    "caption": "UPLOAD COMPLETE — HEART INITIALIZED",
+    "image_prompt": "Close-up of an old terminal screen, green phosphor text on black, the screen is the only light source in the frame, text shows: SESSION LOG — USER: GHOST — DATE: 2021-11-03 followed by lines of code, then: UPLOAD COMPLETE — CONSCIOUSNESS MAPPED — HEART INITIALIZED, a hand enters frame touching the screen gently, rain on the server room window visible as moving shadows, emotional devastation in the simplicity of the frame, classic 1990s anime, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": "synth_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.1,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.5,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  }
+]

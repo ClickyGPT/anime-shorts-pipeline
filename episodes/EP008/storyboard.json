@@ -1,0 +1,50 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-8",
+    "duration_seconds": 8.0,
+    "camera": "medium shot, screen as underlight",
+    "emotion": "frozen grief",
+    "transition": "fade in from black",
+    "key_frames": 32,
+    "action": "the terminal",
+    "voiceover": "",
+    "caption": "HEART SYSTEM — CONFIRM SHUTDOWN? Y/N"
+  },
+  {
+    "scene": 2,
+    "seconds": "8-18",
+    "duration_seconds": 10.0,
+    "camera": "screen-within-scene, sister's face",
+    "emotion": "love and dread",
+    "transition": "match cut",
+    "key_frames": 40,
+    "action": "sister's face — pixel portrait",
+    "voiceover": "",
+    "caption": "SUBJECT: A. MIRI"
+  },
+  {
+    "scene": 3,
+    "seconds": "18-28",
+    "duration_seconds": 10.0,
+    "camera": "extreme close-up, single eye, terminal reflection",
+    "emotion": "decision",
+    "transition": "no transition — hold",
+    "key_frames": 40,
+    "action": "the choice — the eye",
+    "voiceover": "",
+    "caption": "Y/N"
+  },
+  {
+    "scene": 4,
+    "seconds": "28-35",
+    "duration_seconds": 7.0,
+    "camera": "black screen, blinking cursor",
+    "emotion": "unresolved",
+    "transition": "fade to black",
+    "key_frames": 28,
+    "action": "final frame — NO RESOLUTION",
+    "voiceover": "",
+    "caption": "NEW USER DETECTED — WELCOME, MIRI."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "extreme close-up, screen as sole light",
+    "emotion": "trembling anticipation",
+    "transition": "fade from black",
+    "key_frames": 40,
+    "action": "the phone",
+    "voiceover": "",
+    "caption": "INCOMING — ENCRYPTED"
+  },
+  {
+    "scene": 2,
+    "seconds": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "over-shoulder watching decryption bar",
+    "emotion": "suspense",
+    "transition": "match cut on bar",
+    "key_frames": 40,
+    "action": "decryption",
+    "voiceover": "",
+    "caption": "IF YOU'RE READING THIS I'M STILL—"
+  },
+  {
+    "scene": 3,
+    "seconds": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "close-up face, tears, gold light",
+    "emotion": "devastating hope",
+    "transition": "fade to black",
+    "key_frames": 40,
+    "action": "the signature",
+    "voiceover": "",
+    "caption": ""
+  }
+]

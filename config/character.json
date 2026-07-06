@@ -1,0 +1,63 @@
+{
+  "protagonist": {
+    "name": "Asset 314",
+    "age": 36,
+    "nationality": "African-Arab Australian",
+    "occupation": "Former malware architect, current sleeper asset",
+    "physical_traits": {
+      "hair": "Natural afro, dark with subtle copper highlights",
+      "eyes": "Deep brown, intelligent, hyper-observant",
+      "build": "Lean athletic, tactical presence without bulk",
+      "scars": "Subtle facial scar across left eyebrow, knife wound on right forearm",
+      "height": "5'11\"",
+      "distinguishing_features": "Always calculating exits, minimal micro-expressions"
+    },
+    "personality": {
+      "traits": [
+        "Quiet",
+        "Observant", 
+        "Hyper-intelligent",
+        "Emotionally exhausted",
+        "Strategic",
+        "Dry humor",
+        "Calculating"
+      ],
+      "weaknesses": [
+        "Cannot trust anyone",
+        "Sleep deprivation",
+        "PTSD",
+        "Intrusive photographic memory",
+        "Feels responsible for casualties"
+      ]
+    },
+    "skills": [
+      "Reverse Engineering",
+      "Kernel exploitation",
+      "Hardware implants",
+      "Social engineering",
+      "Cryptography",
+      "Drone systems",
+      "Zero-day development",
+      "Tradecraft",
+      "Close Quarters Combat",
+      "Improvised surveillance"
+    ],
+    "affiliations": {
+      "former": [
+        "Russian intelligence handlers",
+        "Chinese cyber procurement operations",
+        "Darknet broker networks"
+      ],
+      "current": "None - officially disappeared"
+    },
+    "style_consistency": {
+      "anime_style": "1990s hand-painted cel animation",
+      "key_visual_references": [
+        "Neon Genesis Evangelion character design",
+        "Akira linework quality",
+        "Ghost in the Shell lighting aesthetic"
+      ],
+      "identity_lock": "Maintain consistent facial proportions, hairstyle, and silhouette across all episodes"
+    }
+  }
+}

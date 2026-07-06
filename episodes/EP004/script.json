@@ -1,0 +1,101 @@
+{
+  "episode": "004",
+  "title": "Blackout",
+  "duration": 30,
+  "theme": "horror",
+  "hook": "Why did the data center go dark?",
+  "act": 2,
+  "mystery": "Why did the data center go dark?",
+  "cinematic_moment": "Emergency lights flicker, silhouette moves between server racks.",
+  "emotional_reveal": "Terminal shows his partner's last logged session — 3 years ago.",
+  "unanswered_question": "What was his partner running before he died?",
+  "character_arc_note": "Grief resurfaces. Partner's ghost in the machine.",
+  "dominant_color": "#CC0000",
+  "color_shift": "Deep red/amber emergency lighting",
+  "emotional_curve": [
+    "stillness before horror",
+    "paranoia",
+    "devastation"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-10",
+      "camera": "wide establishing, power cut wave",
+      "emotion": "stillness before horror",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "power cut",
+      "sound": "power down hum, emergency click, silence",
+      "transition": "hard cut from black",
+      "caption": "POWER LOST.",
+      "image_prompt": "Data center interior, rows of server racks stretching into darkness, main lights dying in a wave from back to front, emergency red lights activating with a harsh click visible as a frame of pure white, after the flash — red-lit aisles with deep black shadows, dust particles visible in red light, protagonist silhouette at far end of an aisle, completely still, the silence of the image is deafening, high contrast red/black, anime horror atmosphere, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "time": "10-20",
+      "camera": "POV with handheld shake, flashlight beam",
+      "emotion": "paranoia",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "movement in the dark",
+      "sound": "footsteps, breath, flashlight hum",
+      "transition": "flicker strobe",
+      "caption": "",
+      "image_prompt": "Protagonist's POV moving through red-lit server aisles, hand reaching into frame holding a small flashlight, beam cutting through dust and darkness, at the edge of the light — a figure moves between racks, just a shadow, just a suggestion, the flashlight beam trembles, emergency lights create strobe-like effect as some flicker, paranoia composition, anime thriller style, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "time": "20-30",
+      "camera": "close-up on terminal screen",
+      "emotion": "devastation",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "the terminal",
+      "sound": "low synth drone, terminal hum",
+      "transition": "fade to black",
+      "caption": "UPLOAD COMPLETE — HEART INITIALIZED",
+      "image_prompt": "Close-up of an old terminal screen, green phosphor text on black, the screen is the only light source in the frame, text shows: SESSION LOG — USER: GHOST — DATE: 2021-11-03 followed by lines of code, then: UPLOAD COMPLETE — CONSCIOUSNESS MAPPED — HEART INITIALIZED, a hand enters frame touching the screen gently, rain on the server room window visible as moving shadows, emotional devastation in the simplicity of the frame, classic 1990s anime, vertical 9:16"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "episode": "005",
+  "title": "Signal",
+  "duration": 30,
+  "theme": "hope",
+  "hook": "An encrypted message arrives from an impossible source.",
+  "act": 2,
+  "mystery": "An encrypted message arrives from an impossible source.",
+  "cinematic_moment": "Cracked phone screen, decryption progress, message appears.",
+  "emotional_reveal": "The message is signed with his sister's private key.",
+  "unanswered_question": "Is his sister alive?",
+  "character_arc_note": "Hope. Painful, dangerous hope. Sister might be alive.",
+  "dominant_color": "#CC9900",
+  "color_shift": "Warm gold/amber (phone screen, hope, memory)",
+  "emotional_curve": [
+    "trembling anticipation",
+    "suspense",
+    "devastating hope"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-10",
+      "camera": "extreme close-up, screen as sole light",
+      "emotion": "trembling anticipation",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "the phone",
+      "sound": "phone vibrate, soft digital ping",
+      "transition": "fade from black",
+      "caption": "INCOMING — ENCRYPTED",
+      "image_prompt": "Extreme close-up of a cracked smartphone screen in darkness, the screen is the only light source, showing an encryption notification with a familiar key fingerprint, finger hovering over the screen trembling, the crack in the glass refracts the light into a subtle rainbow at the edge, background is pure black, the intimacy of the moment, warm amber screen light on dark skin, anime emotional close-up style, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "time": "10-20",
+      "camera": "over-shoulder watching decryption bar",
+      "emotion": "suspense",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "decryption",
+      "sound": "digital decryption ticks, rain",
+      "transition": "match cut on bar",
+      "caption": "IF YOU'RE READING THIS I'M STILL—",
+      "image_prompt": "Over-shoulder shot watching decryption progress bar on laptop, the bar fills slowly, background shows protagonist's apartment at night with rain on window, his posture is rigid with tension, the decrypted message begins appearing character by character, each character appears with a subtle flash, the message partial visible: IF YOU'RE READING THIS I'M STILL—, the rest still decrypting, anime suspense composition, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "time": "20-30",
+      "camera": "close-up face, tears, gold light",
+      "emotion": "devastating hope",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "the signature",
+      "sound": "low synth drone, rain, breath",
+      "transition": "fade to black",
+      "caption": "",
+      "image_prompt": "Close-up of protagonist's face, tears visible but not falling, eyes fixed on something off-screen, expression is complex — hope and pain and disbelief mixed, one hand pressed to mouth, the light source is warm gold from the phone screen reflected in his wet eyes, for the first time his guard is completely down, vulnerable, human, the tough spy exterior cracked open, painterly anime emotional moment, vertical 9:16"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

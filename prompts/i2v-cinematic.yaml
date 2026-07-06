@@ -1,0 +1,197 @@
+# =============================================================================
+# Cinematic Image-to-Video Prompt Template
+# =============================================================================
+# Refactored from the FreeBuff → OpenMontage production prompt. This YAML
+# structure replaces the freeform template at `prompts/i2v-cinematic.md`
+# (the original markdown is preserved in git history for reference).
+#
+# Use with `pipeline/i2v_builder.py` to render a fully-formed i2v prompt
+# string for any scene in the anime-shorts pipeline (or any other source
+# image + scene description).
+#
+# Rendering model: simple Python `str.format_map` against the `template:`
+# field. Tokens use only `{name}` placeholders; no literal braces appear in
+# the prose, so no escaping is required. Missing keys render as empty string.
+# =============================================================================
+
+meta:
+  name: cinematic-i2v
+  description: >-
+    Production-style i2v prompt template for vertical (1080x1920, 9:16)
+    cinematic portrait video. Inputs: 1 source image + rendered descriptive
+    prompt + optional audio direction. Outputs: 4-8s motion clip with
+    synchronized ambient audio.
+  target_resolution: [1080, 1920]
+  aspect_ratio: "9:16"
+  intended_models:
+    - runway-gen4
+    - kling-2.6
+    - veo-3
+    - hailuo-02
+    - vidu-q2
+    - wan-2.2
+  recommended_duration_seconds: [4, 8]
+  freebuff_origin: "Refactored from the FreeBuff → OpenMontage freeform cinematic prompt."
+
+# -----------------------------------------------------------------------------
+# Style presets — injected into the QUALITY block.
+# -----------------------------------------------------------------------------
+styles:
+  anime_2d: >-
+    Classic 1990s 2D anime cel-shading, hand-painted linework,
+    painterly gradients, expressive character design, consistent
+    silhouette, feature-film anime concept art aesthetic, NO
+    photorealism, NO 3D rendering
+  photoreal: >-
+    Ultra-realistic cinematic photography, natural skin tones,
+    physically-based rendering, true-to-life micro-detail,
+    feature-film visual quality, photographic grain
+  hybrid_anime_cinematic: >-
+    Anime aesthetic rendered with cinematic motion: 2D
+    character fidelity inside volumetric 3D-feeling environments,
+    cinematic camera, natural movement physics, hybrid studio
+    aesthetic
+
+# -----------------------------------------------------------------------------
+# Motion intensity presets — injected into the MOTION block.
+# -----------------------------------------------------------------------------
+motion:
+  subtle: >-
+    Natural micro-expressions only: continuous breathing, soft
+    eye motion, occasional blink, minimal micro-movements, cloth
+    and hair physics responding gently to ambient air, no large
+    gestures, no head turns
+  moderate: >-
+    Natural human motion with accurate body mechanics: balanced
+    weight shifts, subtle posture adjustments, soft hand movement,
+    cloth simulation, responsive hair dynamics, smooth motion
+    curves with realistic acceleration and momentum
+  dramatic: >-
+    Expressive cinematic motion: impacts, dynamic gestures,
+    environmental interaction, secondary motion on cloth and
+    hair, momentum shifts, micro-detail in fabric folds and
+    expression, no abrupt changes
+
+# -----------------------------------------------------------------------------
+# Camera movement presets — injected into the CAMERA block.
+# -----------------------------------------------------------------------------
+camera:
+  static: >-
+    Locked-off vertical composition, eye-level perspective,
+    cinematic 50mm lens, shallow depth of field, gentle handheld
+    micro-stabilization, no reframing
+  dolly_forward: >-
+    Vertical composition (1080x1920, 9:16), eye-level perspective,
+    cinematic 50mm lens, slow forward dolly creating subtle
+    intimacy while preserving full-body framing, gentle handheld
+    stabilization, soft parallax enhancing depth, smooth focus
+    transitions and shallow depth of field producing a polished
+    cinematic look
+  dolly_orbit: >-
+    Vertical composition (1080x1920, 9:16), eye-level perspective,
+    cinematic 50mm lens, slow lateral dolly orbit maintaining
+    subject framing, gentle handheld stabilization, smooth focus
+    transitions, soft parallax
+  push_in: >-
+    Vertical composition (1080x1920, 9:16), eye-level perspective,
+    cinematic 50mm lens, slow push-in from medium shot toward
+    close-up, natural focus breathing, handheld micro-stabilization,
+    parallax shift toward subject
+  pull_out: >-
+    Vertical composition (1080x1920, 9:16), eye-level perspective,
+    cinematic 50mm lens, slow pull-out from close-up to medium
+    shot revealing environment, gentle handheld stabilization,
+    smooth focus transition from face to background
+
+# -----------------------------------------------------------------------------
+# Negative prompt applied uniformly to every render. Keep model-agnostic.
+# -----------------------------------------------------------------------------
+negative: >-
+  flicker, warping, ghosting, jitter, identity drift, morphing,
+  extra limbs, missing limbs, deformed hands, fused fingers,
+  bad anatomy, blurry, watermark, text overlay, signature, logo,
+  cropped frame, distorted proportions, abrupt scene change,
+  unnatural skin texture, AI artifacts
+
+# -----------------------------------------------------------------------------
+# Master template — six blocks, one per prompt section.
+# Token names use plain `{name}` braces; the prose bodies below do not
+# contain literal braces, so `str.format_map` is safe without escaping.
+# -----------------------------------------------------------------------------
+template: |
+  ### Scene
+  {scene_block}
+
+  ### Camera
+  {camera_block}
+
+  ### Motion
+  {motion_block}
+
+  ### Lighting
+  {lighting_block}
+
+  ### Audio
+  {audio_block}
+
+  ### Quality Requirements
+  {quality_block}
+
+# -----------------------------------------------------------------------------
+# Canonical example — used as documentation, in the `example` subcommand,
+# and by the README / unit smoke-test. When the renderer is fed neutral
+# defaults, the output should match the spirit of the original FreeBuff →
+# OpenMontage freeform prompt.
+# -----------------------------------------------------------------------------
+example:
+  style: anime_2d
+  motion: moderate
+  camera: dolly_forward
+  scene_block: >-
+    A full-body portrait of the subject comes to life naturally
+    while preserving facial identity, hairstyle, clothing, body
+    proportions, and the original environment. The character
+    remains relaxed and confident, breathing subtly, blinking
+    occasionally, making small posture adjustments, and
+    interacting naturally with the surrounding space. Clothing
+    responds realistically to movement; hair shifts gently with
+    the ambient breeze. Every movement feels intentional, smooth,
+    and physically believable.
+  camera_block: >-
+    Vertical composition (1080x1920, 9:16). Eye-level perspective
+    using a cinematic 50mm lens. Slow forward dolly creates subtle
+    intimacy while maintaining full-body framing. Gentle handheld
+    stabilization introduces natural micro-movements without
+    distracting shake. Soft parallax enhances depth, with smooth
+    focus transitions and shallow depth of field producing a
+    polished cinematic look. Camera movement remains continuous
+    and fluid throughout the shot.
+  motion_block: >-
+    Natural human motion with accurate body mechanics. Continuous
+    breathing, realistic blinking, subtle facial expressions,
+    balanced weight shifts, soft hand movement, cloth simulation,
+    and responsive hair dynamics. Motion is temporally consistent
+    with no abrupt changes, preserving anatomy and identity from
+    beginning to end. All movement follows realistic acceleration,
+    momentum, and secondary motion.
+  lighting_block: >-
+    Maintain the original lighting direction while introducing
+    subtle dynamic changes caused by movement. Soft shadows remain
+    stable and physically accurate. High dynamic range, natural
+    skin tones, realistic reflections, cinematic contrast, and
+    fine surface detail create a premium feature-film aesthetic.
+  audio_block: >-
+    Natural synchronized environmental sound appropriate to the
+    setting, including gentle ambience, light wind, clothing
+    movement, footsteps if applicable, and realistic spatial
+    acoustics. Audio remains clean, immersive, and synchronized
+    with visible action. No background music unless implied by the
+    scene.
+  quality_block: >-
+    Ultra-realistic cinematic rendering, stable facial identity,
+    anatomically correct proportions, consistent clothing details,
+    coherent temporal motion, realistic physics, smooth frame
+    interpolation, high micro-detail, filmic color grading, sharp
+    focus on the subject, natural motion blur, artifact-free
+    rendering, and seamless continuity with no flicker, warping,
+    ghosting, jitter, or identity drift.

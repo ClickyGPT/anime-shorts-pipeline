@@ -1,0 +1,143 @@
+[
+  {
+    "scene_number": 1,
+    "time_range": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "medium action shot, dynamic grab",
+    "emotion": "panic",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "compromise — go-bag, window blooming",
+    "sound": "explosion, glass shatter, fire roar, rain",
+    "transition": {
+      "type": "explosion_flash_white",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Protagonist in safehouse, mid-action grabbing go-bag, explosion visible through window behind him in orange bloom, his face half-lit by firelight half in shadow, debris beginning to fly toward window, rain outside contrasting with fire inside, dynamic pose mid-movement, coat trailing behind him, anime action composition with motion blur on background elements, vertical 9:16",
+    "ambient_layers": {
+      "ambience": "rain",
+      "tech": null,
+      "music": "synth_drone",
+      "fx": "static"
+    },
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": [
+        "static"
+      ]
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.2,
+      "chromatic_aberration": 0.5,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 2,
+    "time_range": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "vertical composition, fire escape grid",
+    "emotion": "betrayal",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "fire escape — looking up at betrayal",
+    "sound": "rain impact on metal, fire roar, footsteps",
+    "transition": {
+      "type": "frame_tearing",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Vertical composition of fire escape in rain, protagonist descending rapidly, above him the safehouse window glows orange, below him the street is dark and wet, his figure is framed by the metal grid of the fire escape creating a cage-like composition, rain streaks diagonal across the frame, he's looking up at the window with an expression of betrayal, not fear — betrayal, anime dramatic angle, vertical 9:16",
+    "ambient_layers": {
+      "ambience": "rain",
+      "tech": null,
+      "music": "low_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [
+        "low_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.4,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "emergency_red": 0.4
+    }
+  },
+  {
+    "scene_number": 3,
+    "time_range": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "close-up hand, radio, single green LED",
+    "emotion": "ground disappears",
+    "dialogue": "",
+    "voiceover": "You were always the asset.",
+    "visual": "the radio",
+    "sound": "radio crackle, rain, heartbeat",
+    "transition": {
+      "type": "signal_loss_to_black",
+      "duration": 0.6
+    },
+    "caption": "YOU WERE ALWAYS THE ASSET.",
+    "image_prompt": "Close-up of protagonist's hand holding a small radio, thumb on volume knob, the radio is backlit with a small green LED, his ear pressed to it, face not visible but body language suggests the ground has disappeared, rain falling on the radio and his hand, the darkness around him is absolute except for this tiny green light, intimate devastating moment, anime minimalist composition, vertical 9:16",
+    "ambient_layers": {
+      "ambience": "rain",
+      "tech": "static",
+      "music": null,
+      "fx": "heartbeat"
+    },
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [
+        "static"
+      ],
+      "music": [],
+      "fx": [
+        "heartbeat"
+      ]
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "shadow_crush": 0.95
+    }
+  }
+]

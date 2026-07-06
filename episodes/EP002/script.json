@@ -1,0 +1,129 @@
+{
+  "episode": "002",
+  "title": "Dead Drop",
+  "duration": 35,
+  "theme": "mystery",
+  "hook": "Who set up the physical exchange?",
+  "act": 1,
+  "mystery": "Who set up the physical exchange?",
+  "cinematic_moment": "Alley handshake, gun drawn from shadow, rain reflection on barrel.",
+  "emotional_reveal": "The contact whispers his real name — not his cover.",
+  "unanswered_question": "What's on the encrypted drive?",
+  "character_arc_note": "First crack. Someone knows who he really is.",
+  "dominant_color": "#CC6600",
+  "color_shift": "Warm amber/orange dominant",
+  "emotional_curve": [
+    "tension",
+    "anticipation",
+    "danger",
+    "shock",
+    "flight"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-7",
+      "camera": "tracking shot, low angle, push in",
+      "emotion": "tension",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "alley approach",
+      "sound": "rain, distant traffic",
+      "transition": "fade in from black",
+      "caption": "",
+      "image_prompt": "Vertical alley between tall buildings, rain falling in visible streaks framed by brick walls, single orange streetlight creating a pool of warm light, protagonist walking toward camera from deep in the alley, collar turned up, hands in pockets, puddles reflecting neon from cross street, steam rising from grate, atmospheric perspective with far end disappearing into fog, cyberpunk noir, classic 1990s anime, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "time": "7-14",
+      "camera": "extreme close-up, frozen impact frame",
+      "emotion": "anticipation",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "the handshake",
+      "sound": "rain on skin, breath",
+      "transition": "hard cut",
+      "caption": "",
+      "image_prompt": "Two hands meeting in exchange — one dark-skinned, one pale with visible tattoos, a small USB drive passing between them, rain falling around the hands in slow motion, shallow depth of field, background completely blurred into bokeh of neon colors, dramatic side lighting from a nearby sign, the moment frozen like an anime impact frame, high contrast, painterly edges, vertical 9:16 composition"
+    },
+    {
+      "scene": 3,
+      "time": "14-21",
+      "camera": "low angle looking up, Dutch angle",
+      "emotion": "danger",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "gun from shadow",
+      "sound": "rain, silence, hammer click",
+      "transition": "speed line wipe",
+      "caption": "",
+      "image_prompt": "Low angle shot looking up at a figure emerging from darkness, only the hand and gun visible in a slice of orange light, rest of figure is pure black silhouette, gun is a dark semi-automatic pistol, rain visible as streaks in the light, the gun is pointed directly at camera/protagonist position, anime speed lines converging on the gun muzzle, dutch angle, high contrast, minimal color palette, classic 1990s anime cinematic moment, vertical 9:16"
+    },
+    {
+      "scene": 4,
+      "time": "21-28",
+      "camera": "extreme close-up of mouth and one eye",
+      "emotion": "shock",
+      "dialogue": "",
+      "voiceover": "He knows my real name.",
+      "visual": "contact's face",
+      "sound": "breath in cold air, rain",
+      "transition": "match cut",
+      "caption": "",
+      "image_prompt": "Extreme close-up of the contact's mouth whispering, lips parted, rain on skin, one eye visible in frame looking directly at camera with knowing expression, the name being whispered creates visible breath in cold air, background is completely abstracted into neon blur, high contrast lighting from below creating sinister shadows, painterly cel shading with sharp edges, anime style, vertical 9:16"
+    },
+    {
+      "scene": 5,
+      "time": "28-35",
+      "camera": "tracking shot reverse, dynamic lean",
+      "emotion": "flight",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "running",
+      "sound": "rain impact, footsteps, bass impact",
+      "transition": "rgb split",
+      "caption": "Run.",
+      "image_prompt": "Protagonist running toward camera down the alley, coat flying open, face determined with anger and fear mixed, rain hitting his face visible as white streaks, alley walls blur with anime speed lines, puddle splashing beneath his feet frozen in mid-splash, dynamic pose with forward lean, shallow depth of field, orange and blue color split lighting, film grain heavy, classic 1990s anime action composition, vertical 9:16"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

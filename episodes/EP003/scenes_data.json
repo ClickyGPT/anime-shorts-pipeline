@@ -1,0 +1,138 @@
+[
+  {
+    "scene_number": 1,
+    "time_range": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "grid composition, surveillance montage",
+    "emotion": "unease",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "multiple feeds",
+    "sound": "static, CRT hum, distant radio chatter",
+    "transition": {
+      "type": "static_fade_in",
+      "duration": 0.6
+    },
+    "caption": "SUBJECT: UNKNOWN",
+    "image_prompt": "Grid composition of 6 surveillance screens arranged vertically, each showing a different angle of the same man walking through different locations — subway, store, street, each feed has a timestamp and SUBJECT: UNKNOWN label, one screen shows him looking directly into the camera, CRT scan lines over all feeds, green and cyan color palette, dark room reflected in screen glass, anime limited animation style with only the protagonist moving in each feed, vertical 9:16, paranoia atmosphere",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": null,
+      "fx": "static"
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [],
+      "fx": [
+        "static"
+      ]
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.7,
+      "film_grain_intensity": 0.18,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 2,
+    "time_range": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "medium close-up at desk, screen glow",
+    "emotion": "horror",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "realization — the feed is of his own room",
+    "sound": "static spike, heartbeat, silence",
+    "transition": {
+      "type": "frame_tearing",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Protagonist sitting at desk, multiple laptops open around him, face lit only by screens showing he is being watched, expression shifting from focus to horror, hands frozen over keyboard, one screen shows a live feed of HIMSELF from a camera position inside his own room, the camera angle in the feed matches the current actual angle, reality breaking down, glitch artifacts at edges of frame, anime psychological horror moment, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": null,
+      "fx": "heartbeat"
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [],
+      "fx": [
+        "heartbeat"
+      ]
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.25,
+      "chromatic_aberration": 0.5,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "shadow_crush": 0.95
+    }
+  },
+  {
+    "scene_number": 3,
+    "time_range": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "wide shot, blue LED verticals",
+    "emotion": "cold dread",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "server room",
+    "sound": "server fans, low synth drone",
+    "transition": {
+      "type": "fade_to_black",
+      "duration": 0.6
+    },
+    "caption": "TRAFFIC: → UNKNOWN",
+    "image_prompt": "Protagonist in dark server room, blue LED lights from hundreds of servers creating vertical lines of light, he's crouched examining a specific rack, cable in hand, his face illuminated by a tablet screen showing network traffic logs, the logs show data flowing TO an unknown destination, cold sterile environment contrasting with his warm body heat visible as subtle color shift, volumetric light from server LEDs, Ghost in the Shell aesthetic, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": "synth_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.4,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.4,
+      "scanline_strength": 0.2
+    }
+  }
+]

@@ -1,0 +1,29 @@
+CapCut Steps — exact sequence
+
+1) New project → 9:16 / 1080x1920
+2) Media bin -> add panelA.png, panelB.png, panelC.png
+3) Timeline -> drag panelA, panelB, panelC ending to end
+4) Inspector -> set each clip duration:
+   - panelA: 5s
+   - panelB: 10s
+   - panelC: 10s
+5) Effects -> Transitions -> Cross Dissolve between panels
+6) Audio -> add royalty-free lofi jazz track underneath
+7) Text -> Subtitle Auto-generate from voiceover/Narration if present
+   (if silent, add 3 text overlays manually)
+
+   Overlay 1 (A) - 0:00:
+   "A tiny ramen stall. A rainy night."
+
+   Overlay 2 (B) - 0:05:
+   "He didn't pay with cash..."
+
+   Overlay 3 (C) - 0:15:
+   "The smallest acts stay the longest."
+
+8) End card 40-60s:
+   black bg or panelC still
+   @yourhandle
+   Subscribe
+
+9) Export -> 1080x1920, 30fps, H.264 high bitrate

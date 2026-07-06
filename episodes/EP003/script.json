@@ -1,0 +1,101 @@
+{
+  "episode": "003",
+  "title": "Echo Chamber",
+  "duration": 30,
+  "theme": "paranoia",
+  "hook": "Who is surveilling the surveiller?",
+  "act": 2,
+  "mystery": "Who is surveilling the surveiller?",
+  "cinematic_moment": "POV shot: protagonist sees himself on multiple surveillance feeds in real-time.",
+  "emotional_reveal": "The feeds are streaming from his own compromised server.",
+  "unanswered_question": "Is HEART watching him?",
+  "character_arc_note": "Paranoia. Trust no one. Trust nothing.",
+  "dominant_color": "#00CCCC",
+  "color_shift": "Cold blue/cyan dominant",
+  "emotional_curve": [
+    "unease",
+    "horror",
+    "cold dread"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-10",
+      "camera": "grid composition, surveillance montage",
+      "emotion": "unease",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "multiple feeds",
+      "sound": "static, CRT hum, distant radio chatter",
+      "transition": "static fade in",
+      "caption": "SUBJECT: UNKNOWN",
+      "image_prompt": "Grid composition of 6 surveillance screens arranged vertically, each showing a different angle of the same man walking through different locations — subway, store, street, each feed has a timestamp and SUBJECT: UNKNOWN label, one screen shows him looking directly into the camera, CRT scan lines over all feeds, green and cyan color palette, dark room reflected in screen glass, anime limited animation style with only the protagonist moving in each feed, vertical 9:16, paranoia atmosphere"
+    },
+    {
+      "scene": 2,
+      "time": "10-20",
+      "camera": "medium close-up at desk, screen glow",
+      "emotion": "horror",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "realization — the feed is of his own room",
+      "sound": "static spike, heartbeat, silence",
+      "transition": "frame tearing",
+      "caption": "",
+      "image_prompt": "Protagonist sitting at desk, multiple laptops open around him, face lit only by screens showing he is being watched, expression shifting from focus to horror, hands frozen over keyboard, one screen shows a live feed of HIMSELF from a camera position inside his own room, the camera angle in the feed matches the current actual angle, reality breaking down, glitch artifacts at edges of frame, anime psychological horror moment, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "time": "20-30",
+      "camera": "wide shot, blue LED verticals",
+      "emotion": "cold dread",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "server room",
+      "sound": "server fans, low synth drone",
+      "transition": "fade to black",
+      "caption": "TRAFFIC: → UNKNOWN",
+      "image_prompt": "Protagonist in dark server room, blue LED lights from hundreds of servers creating vertical lines of light, he's crouched examining a specific rack, cable in hand, his face illuminated by a tablet screen showing network traffic logs, the logs show data flowing TO an unknown destination, cold sterile environment contrasting with his warm body heat visible as subtle color shift, volumetric light from server LEDs, Ghost in the Shell aesthetic, vertical 9:16"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

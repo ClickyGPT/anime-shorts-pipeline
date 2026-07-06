@@ -1,0 +1,38 @@
+workflows:
+  panel_a:
+    filename: assets/panelA.png
+    prompt: |
+      cozy lofi anime illustration, mid shot, tiny ramen stall at night,
+      girl in white apron, hair tied with ribbon, steam rising from bowl,
+      wet pavement reflections, blue neon sign glow, warm gold lamp,
+      soft bokeh, rainy atmosphere, 2D anime background aesthetic,
+      gentle contrast, moody, intimate, high detail
+    negative: text, watermark, blurry, photorealistic, 3D, messy
+    size: [1024, 1792]
+    steps: 28
+    cfg: 6.5
+
+  panel_b:
+    filename: assets/panelB.png
+    prompt: |
+      cozy lofi anime illustration, close-up over counter,
+      hands exchanging a small folded paper note, handwritten style,
+      low key lighting, soft rim light, warm shadows, gentle mood,
+      rain streaks on glass behind, anime key visual, clean lines
+    negative: text, watermark, blurry, photorealistic, 3D, cluttered
+    size: [1024, 1792]
+    steps: 28
+    cfg: 6.5
+
+  panel_c:
+    filename: assets/panelC.png
+    prompt: |
+      cozy lofi anime illustration, wide street-level view,
+      rain letting up, two figures with transparent plastic umbrellas,
+      wet ground reflection, bokeh city lights in teal and amber,
+      hopeful warm atmosphere, 2D anime background aesthetic,
+      cinematic, soft focus, high detail
+    negative: text, watermark, blurry, photorealistic, 3D
+    size: [1024, 1792]
+    steps: 30
+    cfg: 7.0

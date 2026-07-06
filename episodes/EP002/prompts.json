@@ -1,0 +1,26 @@
+{
+  "base_style": "Classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, Ghost in the Shell lighting aesthetic; expressive line art, painterly cel shading, cinematic neon lighting, rain-soaked environments, high contrast, volumetric fog, film grain, vertical 9:16.",
+  "scene_prompts": [
+    {
+      "scene": 1,
+      "enhanced_prompt": "Vertical alley between tall buildings, rain falling in visible streaks framed by brick walls, single orange streetlight creating a pool of warm light, protagonist walking toward camera from deep in the alley, collar turned up, hands in pockets, puddles reflecting neon from cross street, steam rising from grate, atmospheric perspective with far end disappearing into fog, cyberpunk noir, classic 1990s anime, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "enhanced_prompt": "Two hands meeting in exchange — one dark-skinned, one pale with visible tattoos, a small USB drive passing between them, rain falling around the hands in slow motion, shallow depth of field, background completely blurred into bokeh of neon colors, dramatic side lighting from a nearby sign, the moment frozen like an anime impact frame, high contrast, painterly edges, vertical 9:16 composition, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "enhanced_prompt": "Low angle shot looking up at a figure emerging from darkness, only the hand and gun visible in a slice of orange light, rest of figure is pure black silhouette, gun is a dark semi-automatic pistol, rain visible as streaks in the light, the gun is pointed directly at camera/protagonist position, anime speed lines converging on the gun muzzle, dutch angle, high contrast, minimal color palette, classic 1990s anime cinematic moment, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 4,
+      "enhanced_prompt": "Extreme close-up of the contact's mouth whispering, lips parted, rain on skin, one eye visible in frame looking directly at camera with knowing expression, the name being whispered creates visible breath in cold air, background is completely abstracted into neon blur, high contrast lighting from below creating sinister shadows, painterly cel shading with sharp edges, anime style, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 5,
+      "enhanced_prompt": "Protagonist running toward camera down the alley, coat flying open, face determined with anger and fear mixed, rain hitting his face visible as white streaks, alley walls blur with anime speed lines, puddle splashing beneath his feet frozen in mid-splash, dynamic pose with forward lean, shallow depth of field, orange and blue color split lighting, film grain heavy, classic 1990s anime action composition, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    }
+  ],
+  "negative_prompt": "photorealistic, 3d render, cgi, blurry, low quality, watermark, text overlay, deformed, ugly, extra limbs, bad anatomy, nsfw, cartoon, chibi, full body wide shot"
+}

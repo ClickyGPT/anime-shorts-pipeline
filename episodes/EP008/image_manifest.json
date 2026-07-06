@@ -1,0 +1,26 @@
+[
+  {
+    "scene_number": 1,
+    "path": "episodes/EP008/assets/scene_01.png",
+    "exists": true,
+    "size_bytes": 1541099
+  },
+  {
+    "scene_number": 2,
+    "path": "episodes/EP008/assets/scene_02.png",
+    "exists": true,
+    "size_bytes": 1591731
+  },
+  {
+    "scene_number": 3,
+    "path": "episodes/EP008/assets/scene_03.png",
+    "exists": true,
+    "size_bytes": 1622935
+  },
+  {
+    "scene_number": 4,
+    "path": "episodes/EP008/assets/scene_04.png",
+    "exists": true,
+    "size_bytes": 5659077
+  }
+]

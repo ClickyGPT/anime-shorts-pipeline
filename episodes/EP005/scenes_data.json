@@ -1,0 +1,138 @@
+[
+  {
+    "scene_number": 1,
+    "time_range": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "extreme close-up, screen as sole light",
+    "emotion": "trembling anticipation",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "the phone",
+    "sound": "phone vibrate, soft digital ping",
+    "transition": {
+      "type": "fade_from_black",
+      "duration": 0.6
+    },
+    "caption": "INCOMING — ENCRYPTED",
+    "image_prompt": "Extreme close-up of a cracked smartphone screen in darkness, the screen is the only light source, showing an encryption notification with a familiar key fingerprint, finger hovering over the screen trembling, the crack in the glass refracts the light into a subtle rainbow at the edge, background is pure black, the intimacy of the moment, warm amber screen light on dark skin, anime emotional close-up style, vertical 9:16",
+    "ambient_layers": {
+      "ambience": null,
+      "tech": "crt_hum",
+      "music": null,
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.35,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 2,
+    "time_range": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "over-shoulder watching decryption bar",
+    "emotion": "suspense",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "decryption",
+    "sound": "digital decryption ticks, rain",
+    "transition": {
+      "type": "match_cut_on_bar",
+      "duration": 0.6
+    },
+    "caption": "IF YOU'RE READING THIS I'M STILL—",
+    "image_prompt": "Over-shoulder shot watching decryption progress bar on laptop, the bar fills slowly, background shows protagonist's apartment at night with rain on window, his posture is rigid with tension, the decrypted message begins appearing character by character, each character appears with a subtle flash, the message partial visible: IF YOU'RE READING THIS I'M STILL—, the rest still decrypting, anime suspense composition, vertical 9:16",
+    "ambient_layers": {
+      "ambience": "rain",
+      "tech": "crt_hum",
+      "music": "synth_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [
+        "crt_hum"
+      ],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 1.0,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "shadow_crush": 0.9
+    }
+  },
+  {
+    "scene_number": 3,
+    "time_range": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "close-up face, tears, gold light",
+    "emotion": "devastating hope",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "the signature",
+    "sound": "low synth drone, rain, breath",
+    "transition": {
+      "type": "fade_to_black",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Close-up of protagonist's face, tears visible but not falling, eyes fixed on something off-screen, expression is complex — hope and pain and disbelief mixed, one hand pressed to mouth, the light source is warm gold from the phone screen reflected in his wet eyes, for the first time his guard is completely down, vulnerable, human, the tough spy exterior cracked open, painterly anime emotional moment, vertical 9:16",
+    "ambient_layers": {
+      "ambience": "rain",
+      "tech": null,
+      "music": "synth_drone",
+      "fx": null
+    },
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [
+        "synth_drone"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.0,
+      "amber_highlight_intensity": 1.5,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  }
+]

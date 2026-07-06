@@ -1,0 +1,38 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "wide establishing, power cut wave",
+    "emotion": "stillness before horror",
+    "transition": "hard cut from black",
+    "key_frames": 40,
+    "action": "power cut",
+    "voiceover": "",
+    "caption": "POWER LOST."
+  },
+  {
+    "scene": 2,
+    "seconds": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "POV with handheld shake, flashlight beam",
+    "emotion": "paranoia",
+    "transition": "flicker strobe",
+    "key_frames": 40,
+    "action": "movement in the dark",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 3,
+    "seconds": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "close-up on terminal screen",
+    "emotion": "devastation",
+    "transition": "fade to black",
+    "key_frames": 40,
+    "action": "the terminal",
+    "voiceover": "",
+    "caption": "UPLOAD COMPLETE — HEART INITIALIZED"
+  }
+]

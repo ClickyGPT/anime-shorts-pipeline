@@ -1,0 +1,101 @@
+{
+  "episode": "006",
+  "title": "Burn Notice",
+  "duration": 30,
+  "theme": "betrayal",
+  "hook": "How did they find the safehouse?",
+  "act": 3,
+  "mystery": "How did they find the safehouse?",
+  "cinematic_moment": "Fire escape descent, apartment glowing orange behind him, rain.",
+  "emotional_reveal": "His handler's voice on the radio: You were always the asset.",
+  "unanswered_question": "Who actually controls HEART?",
+  "character_arc_note": "Betrayal. Ground disappears. Everything was a lie.",
+  "dominant_color": "#FF4400",
+  "color_shift": "Orange/red fire dominant",
+  "emotional_curve": [
+    "panic",
+    "betrayal",
+    "ground disappears"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-10",
+      "camera": "medium action shot, dynamic grab",
+      "emotion": "panic",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "compromise — go-bag, window blooming",
+      "sound": "explosion, glass shatter, fire roar, rain",
+      "transition": "explosion flash white",
+      "caption": "",
+      "image_prompt": "Protagonist in safehouse, mid-action grabbing go-bag, explosion visible through window behind him in orange bloom, his face half-lit by firelight half in shadow, debris beginning to fly toward window, rain outside contrasting with fire inside, dynamic pose mid-movement, coat trailing behind him, anime action composition with motion blur on background elements, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "time": "10-20",
+      "camera": "vertical composition, fire escape grid",
+      "emotion": "betrayal",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "fire escape — looking up at betrayal",
+      "sound": "rain impact on metal, fire roar, footsteps",
+      "transition": "frame tearing",
+      "caption": "",
+      "image_prompt": "Vertical composition of fire escape in rain, protagonist descending rapidly, above him the safehouse window glows orange, below him the street is dark and wet, his figure is framed by the metal grid of the fire escape creating a cage-like composition, rain streaks diagonal across the frame, he's looking up at the window with an expression of betrayal, not fear — betrayal, anime dramatic angle, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "time": "20-30",
+      "camera": "close-up hand, radio, single green LED",
+      "emotion": "ground disappears",
+      "dialogue": "",
+      "voiceover": "You were always the asset.",
+      "visual": "the radio",
+      "sound": "radio crackle, rain, heartbeat",
+      "transition": "signal loss to black",
+      "caption": "YOU WERE ALWAYS THE ASSET.",
+      "image_prompt": "Close-up of protagonist's hand holding a small radio, thumb on volume knob, the radio is backlit with a small green LED, his ear pressed to it, face not visible but body language suggests the ground has disappeared, rain falling on the radio and his hand, the darkness around him is absolute except for this tiny green light, intimate devastating moment, anime minimalist composition, vertical 9:16"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

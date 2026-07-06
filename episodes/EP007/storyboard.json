@@ -1,0 +1,38 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "overhead shot, table top, fluorescent",
+    "emotion": "clinical dread",
+    "transition": "fade in from white",
+    "key_frames": 40,
+    "action": "the documents",
+    "voiceover": "",
+    "caption": "PROJECT HEART — CLASSIFIED"
+  },
+  {
+    "scene": 2,
+    "seconds": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "close-up face, white screen light",
+    "emotion": "dawning horror",
+    "transition": "frame tearing",
+    "key_frames": 40,
+    "action": "code recognition",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 3,
+    "seconds": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "split-screen, glitch line down the middle",
+    "emotion": "memory fracture",
+    "transition": "vhs tracking to black",
+    "key_frames": 40,
+    "action": "memory flash",
+    "voiceover": "",
+    "caption": "FILE: 2019 — SOURCE: UNKNOWN"
+  }
+]

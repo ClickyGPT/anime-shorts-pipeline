@@ -1,0 +1,16 @@
+# Cover Plan
+
+File: assets/cover_keyframe.png
+Use panel C as thumbnail keyframe.
+
+Overlay text (top center):
+MIDNIGHT RAMEN
+one night. one note.
+
+Graphics:
+- soft noise grain
+- warm amber + teal split
+- crisp font, small border
+
+Aspect: 9:16
+Export: 1280x1920 PNG

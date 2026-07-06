@@ -1,0 +1,6 @@
+{
+  "_comment": "Example publish_manifest.json for HEART EP001. Copy to episodes/EP00N/ and fill in video_id (landscape) + optional shorts_id (Shorts vertical). See publish_thumbnails.py header for the full setup flow.",
+
+  "video_id": "",
+  "shorts_id": ""
+}

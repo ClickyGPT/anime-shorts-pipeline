@@ -1,0 +1,38 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "medium action shot, dynamic grab",
+    "emotion": "panic",
+    "transition": "explosion flash white",
+    "key_frames": 40,
+    "action": "compromise — go-bag, window blooming",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 2,
+    "seconds": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "vertical composition, fire escape grid",
+    "emotion": "betrayal",
+    "transition": "frame tearing",
+    "key_frames": 40,
+    "action": "fire escape — looking up at betrayal",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 3,
+    "seconds": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "close-up hand, radio, single green LED",
+    "emotion": "ground disappears",
+    "transition": "signal loss to black",
+    "key_frames": 40,
+    "action": "the radio",
+    "voiceover": "You were always the asset.",
+    "caption": "YOU WERE ALWAYS THE ASSET."
+  }
+]

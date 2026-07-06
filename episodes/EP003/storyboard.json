@@ -1,0 +1,38 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-10",
+    "duration_seconds": 10.0,
+    "camera": "grid composition, surveillance montage",
+    "emotion": "unease",
+    "transition": "static fade in",
+    "key_frames": 40,
+    "action": "multiple feeds",
+    "voiceover": "",
+    "caption": "SUBJECT: UNKNOWN"
+  },
+  {
+    "scene": 2,
+    "seconds": "10-20",
+    "duration_seconds": 10.0,
+    "camera": "medium close-up at desk, screen glow",
+    "emotion": "horror",
+    "transition": "frame tearing",
+    "key_frames": 40,
+    "action": "realization — the feed is of his own room",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 3,
+    "seconds": "20-30",
+    "duration_seconds": 10.0,
+    "camera": "wide shot, blue LED verticals",
+    "emotion": "cold dread",
+    "transition": "fade to black",
+    "key_frames": 40,
+    "action": "server room",
+    "voiceover": "",
+    "caption": "TRAFFIC: → UNKNOWN"
+  }
+]

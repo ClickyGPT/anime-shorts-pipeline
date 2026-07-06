@@ -1,0 +1,74 @@
+[
+  {
+    "scene": 1,
+    "seconds": "0-8",
+    "duration_seconds": 8.0,
+    "camera": "wide establishing shot, slow push",
+    "emotion": "curiosity",
+    "transition": "rain dissolves into window",
+    "key_frames": 32,
+    "action": "rooftop establishing",
+    "voiceover": "Every system has a ghost. A user that doesn't exist. Until it does.",
+    "caption": ""
+  },
+  {
+    "scene": 2,
+    "seconds": "8-15",
+    "duration_seconds": 7.0,
+    "camera": "interior through window, medium",
+    "emotion": "suspense",
+    "transition": "scanline wipe",
+    "key_frames": 28,
+    "action": "screens through window",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 3,
+    "seconds": "15-22",
+    "duration_seconds": 7.0,
+    "camera": "extreme close-up, Dutch angle",
+    "emotion": "shock",
+    "transition": "rgb split",
+    "key_frames": 28,
+    "action": "close-up reaction",
+    "voiceover": "That username. That's impossible.",
+    "caption": "USER: GHOST — STATUS: ACTIVE"
+  },
+  {
+    "scene": 4,
+    "seconds": "22-30",
+    "duration_seconds": 8.0,
+    "camera": "over-the-shoulder close-up",
+    "emotion": "focus",
+    "transition": "terminal corruption",
+    "key_frames": 32,
+    "action": "hand on keyboard",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 5,
+    "seconds": "30-38",
+    "duration_seconds": 8.0,
+    "camera": "abstract glitch composition",
+    "emotion": "dread",
+    "transition": "vhs tracking error",
+    "key_frames": 32,
+    "action": "static glitch",
+    "voiceover": "",
+    "caption": ""
+  },
+  {
+    "scene": 6,
+    "seconds": "38-45",
+    "duration_seconds": 7.0,
+    "camera": "wide shot, back to camera, slow zoom",
+    "emotion": "question",
+    "transition": "fade to black",
+    "key_frames": 28,
+    "action": "final frame — wall of monitors",
+    "voiceover": "Dead men don't log in.",
+    "caption": "Dead men don't log in."
+  }
+]

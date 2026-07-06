@@ -1,0 +1,32 @@
+[
+  {
+    "scene_number": 1,
+    "path": "/home/chairmanmalware/anime-shorts-pipeline/episodes/EP002/assets/scene_01.png",
+    "exists": true,
+    "size_bytes": 1598673
+  },
+  {
+    "scene_number": 2,
+    "path": "/home/chairmanmalware/anime-shorts-pipeline/episodes/EP002/assets/scene_02.png",
+    "exists": true,
+    "size_bytes": 1593498
+  },
+  {
+    "scene_number": 3,
+    "path": "/home/chairmanmalware/anime-shorts-pipeline/episodes/EP002/assets/scene_03.png",
+    "exists": true,
+    "size_bytes": 16665
+  },
+  {
+    "scene_number": 4,
+    "path": "/home/chairmanmalware/anime-shorts-pipeline/episodes/EP002/assets/scene_04.png",
+    "exists": true,
+    "size_bytes": 1545347
+  },
+  {
+    "scene_number": 5,
+    "path": "/home/chairmanmalware/anime-shorts-pipeline/episodes/EP002/assets/scene_05.png",
+    "exists": true,
+    "size_bytes": 1611363
+  }
+]

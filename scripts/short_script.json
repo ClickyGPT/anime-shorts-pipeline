@@ -1,0 +1,30 @@
+{
+  "title": "Midnight Ramen — 4-Panel Short",
+  "per_image_seconds": 4.0,
+  "scenes": [
+    {
+      "title": "Panel A",
+      "image_url": "https://image.pollinations.ai/prompt/anime%20barista%20girl%20in%20neon%20ramen%20stall%2C%20rainy%20midnight%2C%20steam%2C%20warm%20lamp%2C%201080x1920%20anime%20style&width=1080&height=1920&nologo=true",
+      "narration": "Rain on neon. A tiny stall. Warm steam rising into the cold night.",
+      "caption": "A rainy midnight. A small stall."
+    },
+    {
+      "title": "Panel B",
+      "image_url": "https://image.pollinations.ai/prompt/anime%20hands%20exchanging%20a%20folded%20note%2C%20close%20up%2C%20low%20key%20rim%20light%2C%201080x1920&width=1080&height=1920&nologo=true",
+      "narration": "He didn't pay with cash. He left a note instead.",
+      "caption": "He didn't pay with money."
+    },
+    {
+      "title": "Panel C",
+      "image_url": "https://image.pollinations.ai/prompt/anime%20girl%20opening%20a%20folded%20paper%20note%2C%20soft%20surprise%2C%201080x1920%20anime%20style&width=1080&height=1920&nologo=true",
+      "narration": "'You make bad days warm.' She smiled for the first time that night.",
+      "caption": "You make bad days warm."
+    },
+    {
+      "title": "Panel D",
+      "image_url": "https://image.pollinations.ai/prompt/anime%20street%20wide%20shot%2C%20rain%20slowing%2C%20warm%20bokeh%20lights%2C%201080x1920&width=1080&height=1920&nologo=true",
+      "narration": "The smallest acts stay the longest.",
+      "caption": "The smallest acts stay the longest."
+    }
+  ]
+}

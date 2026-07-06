@@ -1,0 +1,30 @@
+{
+  "base_style": "Classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, Ghost in the Shell lighting aesthetic; expressive line art, painterly cel shading, cinematic neon lighting, rain-soaked environments, high contrast, volumetric fog, film grain, vertical 9:16.",
+  "scene_prompts": [
+    {
+      "scene": 1,
+      "enhanced_prompt": "Wide shot of rain-soaked Tokyo-inspired megacity rooftop at night, neon signs reflected in wet concrete, chain-link fence silhouetted against orange and blue city glow, volumetric fog rising from streets below, a single figure standing at the edge facing away, dark tactical jacket, rain streaking vertical through frame, film grain heavy, extreme depth of field, cyberpunk noir atmosphere, classic 1990s hand-painted anime style, cinematic widescreen composition cropped to vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "enhanced_prompt": "Interior shot through rain-streaked window, multiple monitors displaying scrolling code and network topology maps in green and cyan, warm orange light from screens illuminating dark room, figure visible from behind, hand raised to forehead in recognition, monitor in center shows a login prompt with username GHOST, rain droplets on glass creating distorted reflections of the screens, high contrast between warm screen light and cool blue room shadows, classic 1990s hand-painted anime, Ghost in the Shell lighting, vertical 9:16 composition, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "enhanced_prompt": "Extreme close-up of protagonist's face, eyes wide with recognition, neon blue and orange light split across his face like a glitch, rain visible in background bokeh, subtle facial scar catching light, expression shifts from confusion to fear, one visible eye reflecting a terminal screen showing USER: GHOST STATUS: ACTIVE, painterly cel shading with sharp shadow lines under eyes, dramatic Dutch angle, anime speed lines radiating from pupils, film grain, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 4,
+      "enhanced_prompt": "Over-the-shoulder close-up of hands on mechanical keyboard, fingers hovering over keys trembling slightly, screen shows command line interface with green text on black, terminal prompt reads traceroute GHOST, rain visible through peripheral window, desk lamp casting warm side light, coffee cup with condensation, scattered printed network diagrams, shallow depth of field on hands, high detail on keyboard and screen text, classic 1990s anime style, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 5,
+      "enhanced_prompt": "Abstract glitch composition, CRT scan lines overlaying a distorted face fragment, RGB color separation, horizontal tear through image, data corruption artifacts, interleaved with brief flashes of the login screen, TV static texture, VHS tracking distortion, anime impact frame style with high contrast black and white, vertical streaks of neon color breaking through corruption, the word GHOST visible but fragmented, experimental anime aesthetic, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 6,
+      "enhanced_prompt": "Protagonist standing in dark apartment, back to camera, facing a wall of monitors all showing the same thing, a cursor blinking on a black terminal, rain outside window casting moving shadows across the floor, protagonist's silhouette elongated and distorted, one monitor flickers showing a face for a single frame, oppressive darkness, minimal color mostly blacks and deep blues with only monitor glow as light source, anime limited animation style, vertical 9:16, ending on unresolved tension, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    }
+  ],
+  "negative_prompt": "photorealistic, 3d render, cgi, blurry, low quality, watermark, text overlay, deformed, ugly, extra limbs, bad anatomy, nsfw, cartoon, chibi, full body wide shot"
+}

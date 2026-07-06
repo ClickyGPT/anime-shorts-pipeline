@@ -1,0 +1,11 @@
+# Anime Shorts Pipeline — Python dependencies
+#
+# Existing tooling (ffmpeg, ImageMagick, dotenvTTS, fal_client, edge_tts,
+# google-api-python-client, etc.) is called via system binaries or already
+# installed per-venv (see README.md and individual module docstrings).
+# This file pins only the new dependencies added by the i2v-cinematic
+# refactor.
+
+# YAML loader for prompts/i2v-cinematic.yaml. The i2v_builder refuses to
+# run without it.
+pyyaml>=6.0

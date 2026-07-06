@@ -1,0 +1,143 @@
+{
+  "episode": "001",
+  "title": "Ghost Protocol",
+  "duration": 45,
+  "theme": "discovery",
+  "hook": "A deleted user account logs in from nowhere.",
+  "act": 1,
+  "mystery": "A deleted user account logs in from nowhere.",
+  "cinematic_moment": "Rain-soaked rooftop, figure watches screens through window.",
+  "emotional_reveal": "Protagonist recognizes the username — his dead partner.",
+  "unanswered_question": "Why is a dead man logging in?",
+  "character_arc_note": "Confident. In control. This is just another job.",
+  "dominant_color": "#0066CC",
+  "color_shift": "Cold blue dominant",
+  "emotional_curve": [
+    "curiosity",
+    "suspense",
+    "shock",
+    "focus",
+    "dread",
+    "question"
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "time": "0-8",
+      "camera": "wide establishing shot, slow push",
+      "emotion": "curiosity",
+      "dialogue": "",
+      "voiceover": "Every system has a ghost. A user that doesn't exist. Until it does.",
+      "visual": "rooftop establishing",
+      "sound": "rain ambience",
+      "transition": "rain dissolves into window",
+      "caption": "",
+      "image_prompt": "Wide shot of rain-soaked Tokyo-inspired megacity rooftop at night, neon signs reflected in wet concrete, chain-link fence silhouetted against orange and blue city glow, volumetric fog rising from streets below, a single figure standing at the edge facing away, dark tactical jacket, rain streaking vertical through frame, film grain heavy, extreme depth of field, cyberpunk noir atmosphere, classic 1990s hand-painted anime style, cinematic widescreen composition cropped to vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "time": "8-15",
+      "camera": "interior through window, medium",
+      "emotion": "suspense",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "screens through window",
+      "sound": "rain on glass, CRT hum",
+      "transition": "scanline wipe",
+      "caption": "",
+      "image_prompt": "Interior shot through rain-streaked window, multiple monitors displaying scrolling code and network topology maps in green and cyan, warm orange light from screens illuminating dark room, figure visible from behind, hand raised to forehead in recognition, monitor in center shows a login prompt with username GHOST, rain droplets on glass creating distorted reflections of the screens, high contrast between warm screen light and cool blue room shadows, classic 1990s hand-painted anime, Ghost in the Shell lighting, vertical 9:16 composition"
+    },
+    {
+      "scene": 3,
+      "time": "15-22",
+      "camera": "extreme close-up, Dutch angle",
+      "emotion": "shock",
+      "dialogue": "",
+      "voiceover": "That username. That's impossible.",
+      "visual": "close-up reaction",
+      "sound": "static burst",
+      "transition": "rgb split",
+      "caption": "USER: GHOST — STATUS: ACTIVE",
+      "image_prompt": "Extreme close-up of protagonist's face, eyes wide with recognition, neon blue and orange light split across his face like a glitch, rain visible in background bokeh, subtle facial scar catching light, expression shifts from confusion to fear, one visible eye reflecting a terminal screen showing USER: GHOST STATUS: ACTIVE, painterly cel shading with sharp shadow lines under eyes, dramatic Dutch angle, anime speed lines radiating from pupils, film grain, vertical 9:16"
+    },
+    {
+      "scene": 4,
+      "time": "22-30",
+      "camera": "over-the-shoulder close-up",
+      "emotion": "focus",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "hand on keyboard",
+      "sound": "keyboard clicks, CRT hum",
+      "transition": "terminal corruption",
+      "caption": "",
+      "image_prompt": "Over-the-shoulder close-up of hands on mechanical keyboard, fingers hovering over keys trembling slightly, screen shows command line interface with green text on black, terminal prompt reads traceroute GHOST, rain visible through peripheral window, desk lamp casting warm side light, coffee cup with condensation, scattered printed network diagrams, shallow depth of field on hands, high detail on keyboard and screen text, classic 1990s anime style, vertical 9:16"
+    },
+    {
+      "scene": 5,
+      "time": "30-38",
+      "camera": "abstract glitch composition",
+      "emotion": "dread",
+      "dialogue": "",
+      "voiceover": "",
+      "visual": "static glitch",
+      "sound": "static, signal loss",
+      "transition": "vhs tracking error",
+      "caption": "",
+      "image_prompt": "Abstract glitch composition, CRT scan lines overlaying a distorted face fragment, RGB color separation, horizontal tear through image, data corruption artifacts, interleaved with brief flashes of the login screen, TV static texture, VHS tracking distortion, anime impact frame style with high contrast black and white, vertical streaks of neon color breaking through corruption, the word GHOST visible but fragmented, experimental anime aesthetic, vertical 9:16"
+    },
+    {
+      "scene": 6,
+      "time": "38-45",
+      "camera": "wide shot, back to camera, slow zoom",
+      "emotion": "question",
+      "dialogue": "",
+      "voiceover": "Dead men don't log in.",
+      "visual": "final frame — wall of monitors",
+      "sound": "low drone, rain",
+      "transition": "fade to black",
+      "caption": "Dead men don't log in.",
+      "image_prompt": "Protagonist standing in dark apartment, back to camera, facing a wall of monitors all showing the same thing, a cursor blinking on a black terminal, rain outside window casting moving shadows across the floor, protagonist's silhouette elongated and distorted, one monitor flickers showing a face for a single frame, oppressive darkness, minimal color mostly blacks and deep blues with only monitor glow as light source, anime limited animation style, vertical 9:16, ending on unresolved tension"
+    }
+  ],
+  "audio_layers": {
+    "master": {
+      "narration": "primary voiceover",
+      "ambience": [
+        "rain",
+        "wind"
+      ],
+      "tech": [
+        "crt_hum",
+        "keyboard_clicks",
+        "radio_static"
+      ],
+      "music": [
+        "low_synth_drone",
+        "deep_bass_impact"
+      ],
+      "fx": [
+        "glitch_fx",
+        "heartbeat",
+        "static"
+      ],
+      "transition": "signal_loss_static"
+    },
+    "mixing": {
+      "narration_level": -3.0,
+      "ambience_level": -12.0,
+      "tech_level": -15.0,
+      "music_level": -18.0,
+      "fx_level": -6.0
+    }
+  },
+  "technical_specs": {
+    "resolution": "1080x1920",
+    "frame_rate": 24,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "target_bitrate": "2000k"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "visual_identity": {
+    "primary_inspirations": [
+      "Neon Genesis Evangelion",
+      "Akira", 
+      "Ghost in the Shell",
+      "Psycho Pass",
+      "Ergo Proxy",
+      "Cowboy Bebop",
+      "Tekkonkinkreet",
+      "Jin-Roh"
+    ],
+    "art_style": {
+      "technique": "Classic 1990s hand-painted cel animation",
+      "line_quality": "Expressive, dynamic, varying thickness",
+      "shading": "Painterly cel shading with subtle gradients",
+      "lighting": "Cinematic neon lighting, volumetric fog",
+      "environment": "Rain-soaked, wet reflections, high contrast"
+    },
+    "camera_style": {
+      "movements": [
+        "Slow push-ins",
+        "Dutch angles", 
+        "Extreme close-ups",
+        "Wide establishing shots",
+        "POV surveillance footage",
+        "Drone shots",
+        "Handheld tension"
+      ],
+      "editing_rhythm": {
+        "hook_window": "0-2 seconds",
+        "average_cut_duration": "1.5-3 seconds",
+        "emotional_resolution": "End before resolution",
+        "curiosity_gaps": "Always create unanswered questions"
+      }
+    },
+    "signature_motifs": [
+      "Rain",
+      "CRT monitors",
+      "Glitch transitions",
+      "Neon reflections",
+      "Static interference",
+      "Phone notifications",
+      "Abandoned subway stations",
+      "Industrial warehouses",
+      "Red emergency lighting",
+      "Japanese typography",
+      "Russian radio chatter",
+      "Mandarin intercepts",
+      "Binary overlays"
+    ],
+    "transitions": {
+      "styles": [
+        "CRT roll",
+        "VHS tracking error",
+        "RGB split",
+        "Scanline wipe",
+        "Terminal corruption",
+        "Binary dissolve",
+        "Pixel fragmentation",
+        "Signal loss",
+        "Frame tearing"
+      ],
+      "selection": "Random per scene transition"
+    },
+    "animation_keywords": [
+      "2D anime",
+      "Hand-painted",
+      "24fps look",
+      "Limited animation",
+      "Dynamic smear frames",
+      "Impact frames",
+      "Anime lighting",
+      "Volumetric fog",
+      "Film grain",
+      "Bloom"
+    ],
+    "environment_keywords": [
+      "Rain",
+      "Night city",
+      "Industrial interior",
+      "Data center",
+      "Warehouse",
+      "Subway",
+      "Container docks",
+      "Tokyo-inspired megacity",
+      "Server rooms",
+      "Apartment safehouse",
+      "Abandoned factory"
+    ],
+    "quality_standards": {
+      "output_format": "Feature-film anime concept art",
+      "detail_level": "Highly detailed backgrounds",
+      "character_consistency": "Maintain across all episodes",
+      "anti_photorealism": "No photorealistic rendering",
+      "framing": "Vertical 9:16 for YouTube Shorts"
+    }
+  }
+}

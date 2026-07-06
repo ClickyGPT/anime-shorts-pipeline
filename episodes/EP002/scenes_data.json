@@ -1,0 +1,192 @@
+[
+  {
+    "scene_number": 1,
+    "time_range": "0-7",
+    "duration_seconds": 7.0,
+    "camera": "tracking shot, low angle, push in",
+    "emotion": "tension",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "alley approach",
+    "sound": "rain, distant traffic",
+    "transition": {
+      "type": "crt_roll",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Vertical alley between tall buildings, rain falling in visible streaks framed by brick walls, single orange streetlight creating a pool of warm light, protagonist walking toward camera from deep in the alley, collar turned up, hands in pockets, puddles reflecting neon from cross street, steam rising from grate, atmospheric perspective with far end disappearing into fog, cyberpunk noir, classic 1990s anime, vertical 9:16",
+    "audio_layers": {
+      "ambience": [
+        "rain",
+        "distant_traffic"
+      ],
+      "tech": [],
+      "music": [],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 2,
+    "time_range": "7-14",
+    "duration_seconds": 7.0,
+    "camera": "extreme close-up, frozen impact frame",
+    "emotion": "anticipation",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "the handshake",
+    "sound": "rain on skin, breath",
+    "transition": {
+      "type": "signal_loss",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Two hands meeting in exchange — one dark-skinned, one pale with visible tattoos, a small USB drive passing between them, rain falling around the hands in slow motion, shallow depth of field, background completely blurred into bokeh of neon colors, dramatic side lighting from a nearby sign, the moment frozen like an anime impact frame, high contrast, painterly edges, vertical 9:16 composition",
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  },
+  {
+    "scene_number": 3,
+    "time_range": "14-21",
+    "duration_seconds": 7.0,
+    "camera": "low angle looking up, Dutch angle",
+    "emotion": "danger",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "gun from shadow",
+    "sound": "rain, silence, hammer click",
+    "transition": {
+      "type": "scanline_wipe",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Low angle shot looking up at a figure emerging from darkness, only the hand and gun visible in a slice of orange light, rest of figure is pure black silhouette, gun is a dark semi-automatic pistol, rain visible as streaks in the light, the gun is pointed directly at camera/protagonist position, anime speed lines converging on the gun muzzle, dutch angle, high contrast, minimal color palette, classic 1990s anime cinematic moment, vertical 9:16",
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.4,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "emergency_red": 0.3
+    }
+  },
+  {
+    "scene_number": 4,
+    "time_range": "21-28",
+    "duration_seconds": 7.0,
+    "camera": "extreme close-up of mouth and one eye",
+    "emotion": "shock",
+    "dialogue": "",
+    "voiceover": "He knows my real name.",
+    "visual": "contact's face",
+    "sound": "breath in cold air, rain",
+    "transition": {
+      "type": "vhs_tracking_error",
+      "duration": 0.6
+    },
+    "caption": "",
+    "image_prompt": "Extreme close-up of the contact's mouth whispering, lips parted, rain on skin, one eye visible in frame looking directly at camera with knowing expression, the name being whispered creates visible breath in cold air, background is completely abstracted into neon blur, high contrast lighting from below creating sinister shadows, painterly cel shading with sharp edges, anime style, vertical 9:16",
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.2,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2,
+      "rgb_split": 0.5
+    }
+  },
+  {
+    "scene_number": 5,
+    "time_range": "28-35",
+    "duration_seconds": 7.0,
+    "camera": "tracking shot reverse, dynamic lean",
+    "emotion": "flight",
+    "dialogue": "",
+    "voiceover": "",
+    "visual": "running",
+    "sound": "rain impact, footsteps, bass impact",
+    "transition": {
+      "type": "crt_roll",
+      "duration": 0.6
+    },
+    "caption": "Run.",
+    "image_prompt": "Protagonist running toward camera down the alley, coat flying open, face determined with anger and fear mixed, rain hitting his face visible as white streaks, alley walls blur with anime speed lines, puddle splashing beneath his feet frozen in mid-splash, dynamic pose with forward lean, shallow depth of field, orange and blue color split lighting, film grain heavy, classic 1990s anime action composition, vertical 9:16",
+    "audio_layers": {
+      "ambience": [
+        "rain"
+      ],
+      "tech": [],
+      "music": [
+        "deep_bass_impact"
+      ],
+      "fx": []
+    },
+    "color_grade": {
+      "shadow_lift": 0.1,
+      "black_crush": 0.85,
+      "cyan_midtone_saturation": 1.3,
+      "amber_highlight_intensity": 1.2,
+      "magenta_bloom_strength": 0.8,
+      "film_grain_intensity": 0.15,
+      "chromatic_aberration": 0.3,
+      "bloom_threshold": 0.7,
+      "bloom_intensity": 0.5,
+      "scanline_strength": 0.2
+    }
+  }
+]

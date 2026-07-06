@@ -1,0 +1,18 @@
+{
+  "base_style": "Classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, Ghost in the Shell lighting aesthetic; expressive line art, painterly cel shading, cinematic neon lighting, rain-soaked environments, high contrast, volumetric fog, film grain, vertical 9:16.",
+  "scene_prompts": [
+    {
+      "scene": 1,
+      "enhanced_prompt": "Overhead shot looking down at a table covered in printed documents and photographs, protagonist's hands spreading the papers, some pages show code architecture diagrams labeled PROJECT HEART, others show neural mapping visuals, a photograph of a young woman (sister) with SUBJECT: A.MIRI written on it, harsh overhead fluorescent lighting creating no shadows — clinical, exposed, documentary style within anime aesthetic, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 2,
+      "enhanced_prompt": "Close-up of protagonist's face lit by white screen light, eyes scanning left to right as reading code, expression shifting from confusion to dawning horror, the code reflected in his eyes, one hand rising slowly to touch his own head as if checking if he's real, the horror is quiet — no screaming — just the slow realization, high contrast white and black, anime psychological moment, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    },
+    {
+      "scene": 3,
+      "enhanced_prompt": "Split composition — top half shows a fragmented memory: a younger protagonist at a computer, lab environment, blurred figures in background, the image is degraded like an old VHS tape with tracking lines and color bleed; bottom half shows present protagonist with hand on forehead in pain, the two halves connected by a vertical glitch line, anime experimental flashback style, warm tones in memory vs cold tones in present, vertical 9:16, classic 1990s hand-painted anime style inspired by Neon Genesis Evangelion, Akira, and Ghost in the Shell, expressive line art, painterly cel shading, cinematic neon lighting, film grain, high contrast, volumetric fog, cyberpunk noir atmosphere, feature-film anime concept art, vertical 9:16"
+    }
+  ],
+  "negative_prompt": "photorealistic, 3d render, cgi, blurry, low quality, watermark, text overlay, deformed, ugly, extra limbs, bad anatomy, nsfw, cartoon, chibi, full body wide shot"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "agentic-video-automation",
+  "description": "Turn a simple Hermes goal into a finished vertical anime short: image generation -> assembly -> title/subtitles -> platform packaging.",
+  "inputs": ["goal_text", "aspect", "duration_seconds", "style"],
+  "outputs": ["render_mp4", "thumbnail_png", "platform_copy"],
+  "workflow": [
+    {
+      "id": "parse_goal",
+      "agent": "planner",
+      "prompt": "Read the goal text and extract: topic, mood, 3 scene beats, thumbnail choice. Output as JSON.",
+      "produces": ["scenes.json"]
+    },
+    {
+      "id": "generate_prompts",
+      "agent": "prompt-engineer",
+      "prompt": "For each scene, write an anime image-generation prompt and negative prompt. Output YAML matching ComfyUI scaffolds.",
+      "produces": ["prompts/comfyui-anime.yaml"]
+    },
+    {
+      "id": "build_comfyui_workflows",
+      "agent": "builder",
+      "prompt": "Generate ComfyUI workflow JSONs for each scene panel. Each is a single KSampler + VAE decode + SaveImage with filenames panelA/B/C.",
+      "produces": ["workflows/comfyui-anime-panels.json"]
+    },
+    {
+      "id": "render_images",
+      "agent": "executor",
+      "tool": "comfyui",
+      "prompt": "Launch ComfyUI, queue 3 workflows, wait for assets/panelA.png, panelB.png, panelC.png.",
+      "produces": ["assets/panelA.png", "assets/panelB.png", "assets/panelC.png"]
+    },
+    {
+      "id": "assemble_video",
+      "agent": "executor",
+      "tool": "ffmpeg",
+      "prompt": "Stack A/B/C into 1080x1920 video with crossfades, optional lofi audio track, and end card.",
+      "produces": ["exports/midnight_shift_1080x1920.mp4"]
+    },
+    {
+      "id": "package_for_publish",
+      "agent": "publisher",
+      "prompt": "Write platform copy: title, description, hashtags, end card for YouTube/TikTok/Instagram.",
+      "produces": ["exports/platform-copy.txt"]
+    }
+  ],
+  "fallbacks": [
+    {
+      "trigger": "comfyui_missing",
+      "action": "render placeholder panels with solid colors using PIL or ffmpeg color sources"
+    },
+    {
+      "trigger": "gpu_slow",
+      "action": "reduce generations to 512x896 and increase ffmpeg preset to ultrafast"
+    },
+    {
+      "trigger": "comfyui_unavailable",
+      "action": "use assets/panel*.png from anime-shorts-pipeline if present, else skip to assembler"
+    }
+  ]
+}
